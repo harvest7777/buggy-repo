@@ -1,0 +1,15 @@
+{
+  "repo_url": "PLACEHOLDER — fill in after pushing to GitHub",
+  "base_commit": "PLACEHOLDER — fill in after initial commit",
+  "task": {
+    "title": "sum_evens returns wrong result",
+    "description": "sum_evens() filters odd numbers instead of even numbers due to a wrong modulo comparison (n % 2 == 1 instead of n % 2 == 0). Reproduce by calling sum_evens([1, 2, 3, 4]) — it returns 4 instead of 6.",
+    "failing_tests": [
+      "tests/test_math_utils.py::test_sum_evens_basic",
+      "tests/test_math_utils.py::test_sum_evens_negative"
+    ],
+    "docker_image": "python:3.11-slim",
+    "setup_command": "pip install -r requirements.txt",
+    "test_command": "pytest tests/"
+  }
+}
